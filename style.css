@@ -1,6 +1,6 @@
 html, body {
     font-family: Roboto, sans-serif, Arial, Helvetica;
-    background-color: antiquewhite;
+    background-color: white;
     margin: 0;
     padding: 0;
 }
@@ -46,7 +46,7 @@ html, body {
 }
 
 .hero {
-    height: 200px;
+    height: 120px;
     display: flex;
     gap: 100px;
     background-color: #1f2937;
@@ -119,7 +119,7 @@ html, body {
 .card-wrapper {
     display: flex;
     justify-content: center;
-    gap: 50px;
+    gap: 70px;
     flex-wrap: wrap;
 }
 
@@ -127,13 +127,13 @@ html, body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    max-width: 200px;
+    max-width: 150px;
     
 }
 
 .card {
-   width: 200px;
-   height: 200px;
+   width: 170px;
+   height: 170px;
    border-radius: 15px;
    overflow: hidden;
    border: 2px solid #ddd;
@@ -148,4 +148,94 @@ html, body {
 
 .card-text {
     text-align: center;
+}
+
+.third-section {
+    display: flex;
+    flex-direction: column;
+    background-color: #e5e7eb;
+    height: 450px;
+    justify-content: center;
+    gap: 10px;
+    margin: 0;
+}
+
+.write-up {
+    font-size: 36px;
+    font-weight: 300;
+    color: #1f2937;
+    font-style: italic;
+    margin-left: 300px;
+    margin-right: 300px;
+    margin-bottom: -10px;
+}
+
+.writer {
+    display: flex;
+    flex-direction: column;
+    font-size: 24px;
+    font-weight: 900;
+    margin-left: 840px;
+    color: #1f2937;
+}
+
+.fourth-section {
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.card-cta {
+    display: flex;
+    height: 150px;
+    background-color: #3882f6;
+    border-radius: 8px;
+    margin-left: 250px;
+    margin-right: 250px;
+    gap: 10px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.title-cta {
+    font-size: 22px;
+    font-weight: 600;
+    color: white;
+    margin: 0;
+    padding: 3px;
+}
+
+.text-cta {
+    color: rgb(222, 222, 228);
+    font-size: 18px;
+    margin: 0;
+}
+
+.right-button {
+    background-color: #3882f6;
+    color: white;
+    border-radius: 7px;
+    border: 2px solid rgb(222, 222, 228);
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+    width: 130px;
+    height: 40px;
+}
+
+.footer {
+    display: flex;
+    height: 100px;
+    flex-direction: column;
+    background-color: #1f2937;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-text {
+    font-size: 18px;
+    color: #e5e7eb;
 }
